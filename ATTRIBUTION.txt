@@ -1,0 +1,29 @@
+================================================================================
+  CLUENER — REQUIRED ATTRIBUTION
+================================================================================
+
+  Project:   Cluener (Unified Replicator System)
+  Creator:   Adam Joseph Rivers, Founder & CEO
+  Company:   Synthicsoft Labs
+  Web:       https://synthicsoftlabs.com
+
+  Naming:    "Cluener" is a tongue-in-cheek turn on "get a clue" + "cloner".
+
+  This software is offered as an open-source free enterprise tool.
+
+  REQUIREMENT:
+    Attribution to Synthicsoft Labs and to Adam Joseph Rivers as the
+    developer and creator of Cluener MUST be maintained and remain
+    publicly prominent and visible in:
+
+      • all copies of this software
+      • all derivative works
+      • all public distributions and deployments
+      • documentation and user-facing notices where the tool is offered
+
+    Removing, hiding, or obscuring this attribution is not permitted.
+
+================================================================================
+  Synthicsoft Labs · https://synthicsoftlabs.com
+  Adam Joseph Rivers, Founder & CEO
+================================================================================
