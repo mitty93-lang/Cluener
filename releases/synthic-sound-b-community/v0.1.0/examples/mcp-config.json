@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "synthic-sound-b": {
+      "command": "python",
+      "args": ["/ABSOLUTE/PATH/TO/sound_b.py", "mcp", "--state", "/ABSOLUTE/LOCAL/PRIVATE/board-state.json"]
+    }
+  }
+}

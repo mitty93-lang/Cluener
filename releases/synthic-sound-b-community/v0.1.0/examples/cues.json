@@ -1,0 +1,6 @@
+{
+  "cues": [
+    {"name":"victory","file":"victory.wav"},
+    {"name":"milestone","file":"milestone.wav"}
+  ]
+}
