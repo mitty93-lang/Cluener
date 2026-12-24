@@ -1,4 +1,11 @@
 # Cluener
+
+## Standalone community tools
+
+**[Synthic Sound-B Community v0.1.0](releases/synthic-sound-b-community/v0.1.0/README.md)** — Local, operator-enabled one-shot cue board for user-authorized short WAV recordings, with CLI and MCP interfaces. Source-only starter; no recordings included. Eight native tests and simulated browser cue flow passed. [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/Cluener/4693be21a788110c1f47084a7c37f9a5cc7cbae7/releases/synthic-sound-b-community/Synthic-Sound-B-Community-v0.1.0.zip) · [Release index](publication/index.json).
+
+---
+
 The one and only Cluener - A live AI model cloner from Synthicsoft Labs LLC
 
 **Created by Adam Joseph Rivers, Founder & CEO of [Synthicsoft Labs](https://synthicsoftlabs.com)**

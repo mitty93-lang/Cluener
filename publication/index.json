@@ -1,0 +1,23 @@
+{
+  "schema": "cluener.community-release-index.v1",
+  "releases": [
+    {
+      "id": "synthic-sound-b-community",
+      "name": "Synthic Sound-B Community",
+      "version": "0.1.0",
+      "source": "releases/synthic-sound-b-community/v0.1.0",
+      "archive": "releases/synthic-sound-b-community/Synthic-Sound-B-Community-v0.1.0.zip",
+      "version_page": "releases/synthic-sound-b-community/v0.1.0/README.md",
+      "artifact_commit": "4693be21a788110c1f47084a7c37f9a5cc7cbae7",
+      "download": "https://raw.githubusercontent.com/mitty93-lang/Cluener/4693be21a788110c1f47084a7c37f9a5cc7cbae7/releases/synthic-sound-b-community/Synthic-Sound-B-Community-v0.1.0.zip",
+      "bytes": 30072,
+      "sha256": "5a23205407a54ebae9790642bd462d8941d55c06dd841fd133f08094ae62bf6f",
+      "archive_blob": "3401ce3164c6d6f6619495b0b1c0fa5e6d36c286",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+      "tests": 8,
+      "scope": "Standalone loopback one-shot playback of user-authorized local short PCM WAV files; source and metadata placeholders only. No bundled audio, proprietary details, automated context, hosted/call integration, sound generation, graphical or audible qualification.",
+      "evidence": "Eight native tests, actual loopback HTTP and child MCP stdio, strict UTF-8 malformed encoding rejection and valid frame recovery, DOM/AudioContext simulated one-shot, JS syntax, 16 manifest pins, deterministic rebuild."
+    }
+  ]
+}
